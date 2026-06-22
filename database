@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS products (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  category VARCHAR(255) NOT NULL,
+  hpp INT NOT NULL,
+  sellPrice INT NOT NULL,
+  stock INT NOT NULL,
+  unit VARCHAR(50) NOT NULL,
+  status VARCHAR(50) NOT NULL,
+  image TEXT
+);
+
+INSERT INTO products (name, category, hpp, sellPrice, stock, unit, status, image) VALUES
+('Risol Creamy Mayo', 'Risol Goreng', 2500, 5000, 50, 'pcs', 'Ready', ''),
+('Risol Choco Cheese', 'Risol Goreng', 2800, 5500, 40, 'pcs', 'Ready', ''),
+('Risol Choco Melt', 'Risol Goreng', 2600, 5000, 30, 'pcs', 'Ready', ''),
+('Risol Choco Crunchy', 'Risol Goreng', 2700, 5500, 35, 'pcs', 'Ready', ''),
+('Risol Chizzy', 'Risol Goreng', 3000, 6000, 20, 'pcs', 'Ready', ''),
+('Risol Matcha', 'Risol Goreng', 2800, 5500, 25, 'pcs', 'Ready', ''),
+('Risol Mentai', 'Risol Goreng', 3500, 7000, 15, 'pcs', 'Ready', ''),
+('Risol Tuna Mayo', 'Risol Goreng', 3200, 6500, 20, 'pcs', 'Ready', '');
